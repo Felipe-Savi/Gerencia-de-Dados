@@ -799,7 +799,7 @@ def main():
 
                 print('Enter your query as a python expression.')
                 print('Some examples are:')
-                print('    product[\'modelo\'] == \'24GS60F-B')
+                print('    product[\'modelo\'] == \'24GS60F-B\'')
                 print('    product[\'marca\'] == \'LG\'')
                 print('    product[\'resolucao\'][0] == 1920')
                 print('')
