@@ -31,9 +31,20 @@ python3 main.py
 
 Some options will show up.
 
+### Option 1
+
 If you choose option 1, it will prompt you to enter a query in Python syntax.
+
 You can write any Python expression you want, as the examples shows.
+
 You can even use "or" and "and" to make a more complex expression.
 
+### Option 2
+
 If you choose option 2, the program will scrap websites to update the data in output.json.
+
 This may take some time.
+
+### Option 3
+
+Quits the program.
